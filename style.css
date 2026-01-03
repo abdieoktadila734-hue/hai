@@ -1,0 +1,149 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family:"Poppins", sans-serif;
+}
+
+/* navbar nya */
+
+.Navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 30px;
+	background-color:#6495ED;
+}
+
+.logo {
+	color: white;
+	font-size: 15px;
+	font-weight: bold;
+}
+
+.Nav-Link {
+	display: flex;
+	list-style: none;
+}
+
+.Nav-Link li a {
+	color: white;
+	text-decoration: none;
+	margin-left: 15px;
+	transition: 0.3s;
+}
+
+/* hover navbar dan logo 1*/
+
+.Nav-Link li a:hover{
+	color: #ADD8E6;
+}
+
+.logo:hover{
+	color:#ADD8E6;
+}
+
+/* bagian awal (home) */
+
+.hero {
+	text-align: center;
+	padding-top: 150px;
+	background-color:#F0FFFF;
+	height: 100vh;
+}
+
+.hero h2{
+	font-size: 40px;
+}
+
+.hero p{
+	margin: 10px 0;
+}
+
+/* tombol buat si "hubungi saya" */
+
+.btn {
+	display: inline-block;
+	background-color:#1E90FF;
+	color: white;
+	text-decoration: none;
+	border-radius: 5px;
+	padding: 10px 20px;
+	margin-top: 20px;
+	transition: 0.4s;
+}
+
+/* hover button (2) */
+.btn:hover {
+	background-color: #87CEEB;
+	transform: scale(1.1);
+}
+
+/* isi diri kita (about me) */
+
+.about {
+	text-align: center;
+	padding: 80px 40px;
+}
+
+.card-container {
+	display: flex;
+	gap: 20px;
+	margin-top: 35px;
+	justify-content: center;
+}
+
+.card {
+	padding: 20px;
+	background-color: #4169E1;
+	transition: 0.3s;
+	border-radius: 8px;
+	width: 150px;
+	color: white;
+}
+
+/* hover buat si about ini (3) */
+
+.card:hover {
+    background-color: #87CEEB;
+    transform: translateY(-10px);
+}
+
+/* bagian contact */
+
+.contact {
+	padding: 60px;
+	background-color: #4682B4;
+	text-align: center;
+	color: white;
+}
+
+/* hover text contact (4 dan 5)*/ 
+.contact p:hover {
+	color: 	#40E0D0;
+}
+
+/* hover ig (5) */
+
+.ig {
+	color: white;
+	text-decoration: none;
+	transition: 0.3s;
+}
+
+.ig:hover {
+	color:	#40E0D0;
+	transform: scale(1.1);
+}
+
+/* responsive sederhana */
+
+@media (max-width: 768px) {
+	.Nav-Link {
+		flex-direction: column;
+	}
+	
+	.Nav-Link li {
+		margin: 10px 0;
+	}
+}
